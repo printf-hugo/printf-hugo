@@ -6,7 +6,6 @@
 
 <br>
 
-```bash
 ┌──(hugo㉿kali)-[~]
 └─$ whoami
 > Olá! Eu sou o Hugo (printf-hugo).
