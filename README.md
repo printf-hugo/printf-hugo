@@ -21,7 +21,7 @@
 [STATUS] Aberto a conexões, colaborações e novos desafios.
 ```
 
-### 💻 `$ ls -la ./tech-stack`
+### `$ ls -la ./tech-stack`
 
 **Linguagens & Core:**
 <p align="left">
@@ -42,7 +42,11 @@
 
 ---
 
-### `$ ./connect_socials.sh`  Conecte-se comigo nas redes sociais ou envie uma mensagem direta:  <p align="left"> <a href="https://www.linkedin.com/in/SEU-USUARIO" target="_blank" title="LinkedIn"> <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=FF003C" alt="LinkedIn"/> </a> <a href="https://instagram.com/SEU-USUARIO" target="_blank" title="Instagram"> <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=FF003C" alt="Instagram"/> </a> <a href="https://facebook.com/SEU-USUARIO" target="_blank" title="Facebook"> <img src="https://img.shields.io/badge/Facebook-0D1117?style=for-the-badge&logo=facebook&logoColor=FF003C" alt="Facebook"/> </a> <a href="https://wa.me/55DDDNUMERO" target="_blank" title="WhatsApp"> <img src="https://img.shields.io/badge/WhatsApp-0D1117?style=for-the-badge&logo=whatsapp&logoColor=FF003C" alt="WhatsApp"/> </a> <a href="mailto:SEU-EMAIL" target="_blank" title="Gmail"> <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=FF003C" alt="Gmail"/> </a> <a href="https://discord.com/users/SEU-ID" target="_blank" title="Discord"> <img src="https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=FF003C" alt="Discord"/> </a> </p>  <br>  ### `$ ./fetch_stats.sh --user=printf-hugo`
+### `$ ./connect_socials.sh`  
+Conecte-se comigo nas redes sociais ou envie uma mensagem direta:  
+<p align="left"> <a href="https://www.linkedin.com/in/hugo-medeiros-b8b2ab325/" target="_blank" title="LinkedIn"> <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=FF003C" alt="LinkedIn"/> </a> <a href="https://instagram.com/printf_hugo" target="_blank" title="Instagram"> <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=FF003C" alt="Instagram"/> </a> <a href="https://www.facebook.com/hugopacheco.medeiros" target="_blank" title="Facebook"> <img src="https://img.shields.io/badge/Facebook-0D1117?style=for-the-badge&logo=facebook&logoColor=FF003C" alt="Facebook"/> </a> <a href="https://wa.me/5514982017997" target="_blank" title="WhatsApp"> <img src="https://img.shields.io/badge/WhatsApp-0D1117?style=for-the-badge&logo=whatsapp&logoColor=FF003C" alt="WhatsApp"/> </a> <a href="https://discord.com/users/saga.1040" target="_blank" title="Discord"> <img src="https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=FF003C" alt="Discord"/> </a> </p>  <br>  
+
+### `$ ./fetch_stats.sh --user=printf-hugo`
 
 <div align="center">
   <p>
